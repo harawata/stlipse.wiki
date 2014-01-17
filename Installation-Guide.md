@@ -14,7 +14,7 @@ There are three ways to install Stlipse :
 1. Eclipse Marketplace dialog will open automatically.
 1. Choose features to install.
  * __Stlipse__ is the main plugin.
- * __Stlipse__ Template is just a set of Eclipse templates. Give it a try if you haven't defined any templates for Stripes by yourself.
+ * __Stlipse Template__ is just a set of Eclipse templates. Give it a try if you haven't defined any templates for Stripes by yourself.
 1. Click __Next__.
 1. Review and accept the license, then click __Finish__.
 1. If you see the __Security Warning__, click __OK__.
