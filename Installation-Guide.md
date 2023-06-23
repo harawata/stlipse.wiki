@@ -30,5 +30,5 @@ There are three ways to install Stlipse :
 
 1. Select __Install New Software...__ from __Help__ menu.
 1. Paste the following URL into __Work with:__ field and press Return key.  
-http://dl.bintray.com/harawata/eclipse
+https://github.com/harawata/eclipse-site/
 1. See A) for the rest.
